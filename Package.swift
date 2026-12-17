@@ -15,16 +15,16 @@ let package: Package = .init(
 var DistributedABI: Target {
     var url: String {
         #if os(macOS)
-        "https://api.github.com/repos/ordo-one/internal-distributed-system/releases/assets/679374652"
+        "https://api.github.com/repos/ordo-one/distributed-system-sdk/releases/assets/895153238"
         #else
-        "https://api.github.com/repos/ordo-one/internal-distributed-system/releases/assets/679374651"
+        "https://api.github.com/repos/ordo-one/distributed-system-sdk/releases/assets/895153234"
         #endif
     }
     var checksum: String {
         #if os(macOS)
-        "42d844e11ae36a7c81fcea9ad16421ac9381159be17fb9eeb07e68c4b7ce1164"
+        "d925604f188c4321d1f98437641b01060921acbb171d570c38ca91f59837b051"
         #else
-        "9f0ec7de105839cec1a81cac1c162c104df467fb9e495d23b41a2f3e870e0c76"
+        "d3c0fd5dcfed024bd9ba08520aaec5a8d54ac5aa7e0edc6c377a443c9a350173"
         #endif
     }
     var localSDK: String? {
